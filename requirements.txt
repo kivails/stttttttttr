@@ -1,0 +1,7 @@
+aiogram==3.13.1
+aiosqlite
+aiohttp
+prometheus_client
+python-dotenv
+pytest
+pytest-asyncio

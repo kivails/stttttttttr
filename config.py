@@ -1,0 +1,17 @@
+import os
+
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
+ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+CHANNEL_ID = os.getenv("CHANNEL_ID", "@your_channel")
+CHANNEL_URL = os.getenv("CHANNEL_URL", "https://t.me/your_channel")
+DB_PATH = os.getenv("DB_PATH", "contest.db")
+WEB_HOST = os.getenv("WEB_HOST", "0.0.0.0")
+WEB_PORT = int(os.getenv("PORT", os.getenv("WEB_PORT", "8080")))
+DASH_USER = os.getenv("DASH_USER", "admin")
+DASH_PASS = os.getenv("DASH_PASS", "change_me")
+TICKET_REWARD_JOIN = int(os.getenv("TICKET_REWARD_JOIN", "1"))
+TICKET_REWARD_REF = int(os.getenv("TICKET_REWARD_REF", "2"))
+TICKET_REWARD_GRAND = int(os.getenv("TICKET_REWARD_GRAND", "1"))
+TICKET_REWARD_BOOST = int(os.getenv("TICKET_REWARD_BOOST", "5"))
+REF_LIMIT_PER_HOUR = int(os.getenv("REF_LIMIT_PER_HOUR", "20"))
+CB_LIMIT_PER_MIN = int(os.getenv("CB_LIMIT_PER_MIN", "20"))
